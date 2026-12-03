@@ -1,0 +1,47 @@
+# Refreshes the Latest News page (data/news.json) from official sources every 6 hours.
+# You can also run it any time: GitHub → Actions → "Update immigration news" → Run workflow.
+name: Update immigration news
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch latest news
+        run: node scripts/update-news.mjs
+
+      - name: Save changes
+        run: |
+          if git diff --quiet -- data/news.json && git ls-files --error-unmatch data/news.json >/dev/null 2>&1; then
+            echo "No news changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          git commit -m "Update immigration news"
+          git push
+
+      - name: Refresh the live site (GitHub Pages)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds" || echo "Pages refresh not needed or not available."

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Latest News — Sky Vision Immigration</title>
-<meta name="description" content="Canada immigration news and updates — IRCC announcements, draws, and program changes, in simple language.">
+<meta name="description" content="The most important Canadian immigration news from the last 3 months, updated automatically from official sources.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
@@ -34,75 +34,49 @@
 <section class="page-hero"><div class="wrap">
   <div class="crumbs"><a href="index.html">Home</a><span>/</span>Latest News</div>
   <div class="kicker">Latest news</div>
-  <h1>Canada immigration news, <em>in simple language</em></h1>
-  <p>Updates from IRCC and the provinces — Express Entry draws, study and work permit changes, and PNP news — explained clearly, so you know what changed and what it may mean for you.</p>
+  <h1>Canada immigration news, <em>as it happens</em></h1>
+  <p>The most important updates from the last 3 months — pulled automatically from IRCC and Immigrate Manitoba, so this page is always current.</p>
 </div></section>
-<section><div class="wrap">
-  <div class="reveal">
-    <div class="eyebrow">News &amp; updates</div>
-    <h2>The latest updates</h2>
-    <p class="lead">New items will be published in the cards below as they are announced. Always confirm official details on IRCC’s website — <a href="https://www.canada.ca/en/services/immigration-citizenship.html">canada.ca/immigration</a> — because rules, draw scores, and dates change.</p>
+<section><div class="wrap" id="news-app">
+  <p class="news-meta" id="news-updated" role="status">Loading the latest news…</p>
+
+  <div class="eyebrow">Most important right now</div>
+  <h2>Top stories</h2>
+  <div class="grid3 news-top" id="news-top"><div class="news-card skeleton"></div><div class="news-card skeleton"></div><div class="news-card skeleton"></div></div>
+
+  <div class="draws-grid">
+    <div class="panel">
+      <h3>Express Entry draws</h3>
+      <p class="small-note">Invitations to apply for permanent residence, last 3 months</p>
+      <div id="ee-draws"></div>
+      <a class="text-link" href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html" target="_blank" rel="noopener">All Express Entry rounds on canada.ca ↗</a>
+    </div>
+    <div class="panel">
+      <h3>Manitoba (MPNP) draws</h3>
+      <p class="small-note">Letters of Advice to Apply, last 3 months</p>
+      <div id="mb-draws"></div>
+      <a class="text-link" href="https://immigratemanitoba.com/draws/" target="_blank" rel="noopener">All MPNP draws on immigratemanitoba.com ↗</a>
+    </div>
   </div>
-  <div class="filter" data-filter aria-label="Filter news by topic"><button class="tab" type="button" data-cat="ircc">🏛️ IRCC Updates</button><button class="tab" type="button" data-cat="ee">🍁 Express Entry Draws</button><button class="tab" type="button" data-cat="study">🎓 Study Permit Changes</button><button class="tab" type="button" data-cat="work">💼 Work Permit Changes</button><button class="tab" type="button" data-cat="pnp">🗺️ PNP Updates</button><button class="tab" type="button" data-cat="family">✈️ Visitor &amp; Family News</button></div>
-  <article class="post featured reveal">
-    <div class="cover empty">[ Add news cover image ]</div>
-    <div class="eyebrow">Top story — to be added</div>
-    <div class="meta"><span class="ph">[ Latest news headline to be added ]</span></div>
-    <div class="meta">📅 <span class="ph">[ Date ]</span> 🏷️ <span class="ph">[ Category — e.g. IRCC Update ]</span> Source: <span class="ph">[ Official source link ]</span></div>
-    <p>[ Write the top news update here in simple language — what was announced, who it affects, and what applicants should do next. Link to the official IRCC or provincial announcement as the source. ]</p>
-    <a class="text-link" href="consultation.html">Ask how this affects you →</a>
-  </article>
-  <div class="grid3 news-grid">
-    <article class="post reveal" data-cat="ircc">
-      <div class="cover" role="img" aria-label="Toronto skyline" style="background-image:url('images/news-ircc.jpg'),linear-gradient(135deg,#1b3a66,#0b2240)"></div>
-      <div class="eyebrow">IRCC Updates</div>
-      <div class="meta"><span class="ph">[ News headline to be added ]</span></div>
-      <div class="meta">📅 <span class="ph">[ Date ]</span></div>
-      <p>[ Add a short summary of an IRCC announcement here — in simple words: what changed, who it is for, and the next step. ]</p>
-      <a class="text-link" href="consultation.html">Ask about this update →</a></article><article class="post reveal" data-cat="ee">
-      <div class="cover" role="img" aria-label="Vancouver waterfront" style="background-image:url('images/news-express-entry.jpg'),linear-gradient(135deg,#1b3a66,#0b2240)"></div>
-      <div class="eyebrow">Express Entry Draws</div>
-      <div class="meta"><span class="ph">[ News headline to be added ]</span></div>
-      <div class="meta">📅 <span class="ph">[ Date ]</span></div>
-      <p>[ Add a short summary of the latest Express Entry draw or invitation round here — who was invited and what it may mean for candidates in the pool. ]</p>
-      <a class="text-link" href="consultation.html">Talk through my score →</a></article><article class="post reveal" data-cat="study">
-      <div class="cover" role="img" aria-label="Students on campus" style="background-image:url('images/news-study.jpg'),linear-gradient(135deg,#1b3a66,#0b2240)"></div>
-      <div class="eyebrow">Study Permits</div>
-      <div class="meta"><span class="ph">[ News headline to be added ]</span></div>
-      <div class="meta">📅 <span class="ph">[ Date ]</span></div>
-      <p>[ Add a short summary of a study permit change here — for example, rules for students or post-graduation work permits — and who should take action. ]</p>
-      <a class="text-link" href="consultation.html">Review my study plan →</a></article><article class="post reveal" data-cat="pnp">
-      <div class="cover" role="img" aria-label="Winnipeg at sunset" style="background-image:url('images/news-pnp.jpg'),linear-gradient(135deg,#1b3a66,#0b2240)"></div>
-      <div class="eyebrow">PNP Updates</div>
-      <div class="meta"><span class="ph">[ News headline to be added ]</span></div>
-      <div class="meta">📅 <span class="ph">[ Date ]</span></div>
-      <p>[ Add a short summary of a provincial nominee program update here — which province, which stream, and who may now qualify. ]</p>
-      <a class="text-link" href="consultation.html">Ask about PNP options →</a></article><article class="post reveal" data-cat="work">
-      <div class="cover" role="img" aria-label="Team meeting at an office" style="background-image:url('images/news-work.jpg'),linear-gradient(135deg,#1b3a66,#0b2240)"></div>
-      <div class="eyebrow">Work Permits</div>
-      <div class="meta"><span class="ph">[ News headline to be added ]</span></div>
-      <div class="meta">📅 <span class="ph">[ Date ]</span></div>
-      <p>[ Add a short summary of a work permit or LMIA change here — what is different now, and which workers or employers it affects. ]</p>
-      <a class="text-link" href="consultation.html">Ask about work permits →</a></article><article class="post reveal" data-cat="family">
-      <div class="cover" role="img" aria-label="Family moving into a new home" style="background-image:url('images/news-family.jpg'),linear-gradient(135deg,#1b3a66,#0b2240)"></div>
-      <div class="eyebrow">Visitor &amp; Family</div>
-      <div class="meta"><span class="ph">[ News headline to be added ]</span></div>
-      <div class="meta">📅 <span class="ph">[ Date ]</span></div>
-      <p>[ Add a short summary of visitor visa, Super Visa, or family sponsorship news here — what changed and what families should do next. ]</p>
-      <a class="text-link" href="consultation.html">Plan with us →</a></article>
-  </div>
+
+  <div class="eyebrow" style="margin-top:56px">Last 3 months</div>
+  <h2>All updates</h2>
+  <div class="filter" id="news-chips" aria-label="Filter news by topic"></div>
+  <ol class="timeline" id="news-list"></ol>
+  <p class="blog-empty" id="news-empty" hidden>No updates on this topic in the last 3 months.</p>
+  <div class="center"><button class="btn btn-outline" type="button" id="news-more" hidden>Show more updates</button></div>
 
   <div class="split reveal" style="margin-top:56px;align-items:start">
     <div>
-      <div class="eyebrow">How we share news</div>
-      <h3 class="serif">What you will find here</h3>
-      <p>Every news item on this page will follow the same simple format, so updates are easy to follow — even when the official announcement is hard to read.</p>
+      <div class="eyebrow">Where this news comes from</div>
+      <h3 class="serif">Official sources only</h3>
+      <p>Headlines and summaries come straight from government announcements and refresh automatically every few hours. They are not legal advice — for what a change means for you, book a consultation.</p>
     </div>
     <div class="boxes">
-      <div class="box"><b>What changed</b> — the announcement in plain, simple words.</div>
-      <div class="box"><b>Who it affects</b> — students, workers, families, or PR candidates.</div>
-      <div class="box"><b>What to do next</b> — the practical step to take, if any.</div>
-      <div class="box"><b>Official source</b> — a link to the IRCC or provincial announcement, so you can check the full details yourself.</div>
+      <div class="box"><b>IRCC news releases &amp; statements</b> — announcements from Immigration, Refugees and Citizenship Canada.</div>
+      <div class="box"><b>IRCC notices</b> — program updates such as study permit caps and Express Entry changes.</div>
+      <div class="box"><b>Express Entry rounds</b> — every federal draw, with invitations and the lowest CRS score.</div>
+      <div class="box"><b>Immigrate Manitoba</b> — MPNP draws and provincial notices.</div>
     </div>
   </div>
 
@@ -112,8 +86,10 @@
     <div class="faq"><details><summary>How long does a consultation take, and what should I bring?</summary><p>Plan for about 45–60 minutes. Bring your passport, education documents, language test results if you have them, and a summary of your work history. If you don’t have documents ready yet, come anyway — we’ll give you a checklist.</p></details><details><summary>Can you guarantee my visa or PR will be approved?</summary><p>No — and you should be cautious of anyone who does. Only IRCC officers decide applications. What we guarantee is an honest assessment, a complete and careful file, and clear communication at every step.</p></details><details><summary>What is the difference between Express Entry and a PNP?</summary><p>Express Entry is the federal system for skilled workers, ranked by CRS score. A Provincial Nominee Program lets a province nominate candidates it needs; a nomination adds 600 CRS points or leads to a separate PR application, depending on the stream.</p></details><details><summary>Do you work with clients outside Canada?</summary><p>Yes. Consultations can be held by video call, and most applications are prepared and submitted electronically, wherever you are currently living.</p></details><details><summary>How do I verify a consultant is licensed?</summary><p>Check the consultant’s name and licence number in the public register of the College of Immigration and Citizenship Consultants (CICC) before paying for services. Our consultant details will be listed on the About and Contact pages before launch.</p></details></div>
   </div>
 </div></section>
-<section class="" style="padding-top:0"><div class="wrap"><div class="cta reveal"><div><div class="eyebrow">Still have questions?</div><h2>Ask us directly in a consultation</h2><p>Bring your questions — leave with a clear plan for your pathway.</p></div>
+<section class="" style="padding-top:0"><div class="wrap"><div class="cta reveal"><div><div class="eyebrow">What does this mean for you?</div><h2>Ask us in a consultation</h2><p>News changes quickly. We’ll explain how an update affects your pathway and what to do next.</p></div>
   <a href="consultation.html" class="btn btn-navy">Book a Consultation →</a></div></div></section>
+<script src="js/news-rules.js"></script>
+<script src="js/news.js"></script>
 
 </main>
 

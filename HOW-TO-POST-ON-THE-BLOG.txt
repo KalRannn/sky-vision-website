@@ -1,0 +1,167 @@
+HOW TO POST ON THE SKY VISION BLOG
+==================================
+
+The blog page reads its posts from a Google Sheet. Add a row to the sheet,
+and the post appears on the website a few minutes later. No website login,
+no uploading files.
+
+
+----------------------------------------------------------------------
+PART 1 — ONE-TIME SETUP (about 10 minutes)
+----------------------------------------------------------------------
+
+1. Create the sheet
+   - Go to sheets.google.com and start a blank spreadsheet.
+   - Name it something like "Sky Vision Blog".
+   - File > Import > Upload > choose blog-template.csv (it's in the website folder)
+     > Import location: "Replace current sheet" > Import data.
+   - Rename the tab at the bottom to "Posts" (double-click the tab name).
+
+   You now have these columns. Keep the column names exactly as they are:
+
+   Publish | Date | Title | Category | Author | Summary | Photo | Post
+
+   The 3 example rows are set to Publish = No, so they won't show on the site.
+   Use them as a guide, then delete them whenever you like.
+
+2. Keep dates exactly as you type them
+   - Click the letter B above the Date column to select the whole column.
+   - Format > Number > Plain text.
+
+3. Make long posts easier to read in the sheet (optional)
+   - Select column H (Post) > Format > Wrapping > Wrap.
+
+4. Publish the sheet so the website can read it
+   - File > Share > Publish to web.
+   - Under "Link", change "Entire document" to "Posts",
+     and change "Web page" to "Comma-separated values (.csv)".
+   - Click Publish, then OK.
+   - Copy the link it shows (it ends in output=csv).
+   - Leave "Automatically republish when changes are made" switched on
+     (it's under "Published content and settings").
+
+5. Connect the link to the website (your web person can do this step)
+   - Open the file js/blog-config.js.
+   - Paste the link between the quotes on this line:
+         sheetCsvUrl: "",
+     so it looks like:
+         sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/....../pub?gid=0&single=true&output=csv",
+   - Save, and upload the updated file to the website host.
+
+   Done. The sample posts disappear and the blog now shows your sheet.
+
+
+----------------------------------------------------------------------
+PART 2 — WRITING A NEW POST
+----------------------------------------------------------------------
+
+Add one new row to the Posts tab. Order doesn't matter: the newest date
+shows first, and the newest post is shown large at the top of the blog.
+
+  Publish   Type Yes to show the post. Anything else (or empty) keeps it
+            hidden, which is handy for drafts.
+  Date      Type it like 2026-12-01 (year-month-day).
+  Title     The post's headline.
+  Category  A short topic, e.g. Express Entry, Study Permits, IRCC News.
+            Every category you use becomes a filter button on the blog,
+            so keep the spelling the same each time.
+  Author    Optional. Empty = "Sky Vision Immigration".
+  Summary   Optional. One or two sentences shown on the blog card.
+            Empty = the blog uses the first lines of the post.
+  Photo     Optional. See "Adding a photo" below.
+  Post      The full article. See "Formatting the post" below.
+
+Your post appears on the website within about 5 minutes
+(Google takes a few minutes to update the published copy).
+
+TIP: Write long posts in Google Docs or Notepad first. Then double-click
+the Post cell (so you see a blinking cursor INSIDE the cell) and paste.
+If you paste without double-clicking first, Google Sheets splits your
+text across many rows.
+
+
+----------------------------------------------------------------------
+FORMATTING THE POST
+----------------------------------------------------------------------
+
+Inside the Post cell:
+
+  - Every new line becomes a new paragraph.
+    (To start a new line inside a cell: Ctrl + Enter.  Mac: ⌘ + Enter.)
+
+  - A heading: start the line with two hash signs and a space
+        ## What changed
+
+  - A bullet point: start the line with a dash and a space
+        - Valid passport
+
+  - Bold words: put two stars on each side
+        **Deadlines are strict.**
+
+  - A link with your own words:
+        [IRCC's announcement](https://www.canada.ca/...)
+
+  - Or just paste a web address starting with https://
+    and it becomes a link automatically.
+
+Example Post cell:
+
+    IRCC announced a change to study permits this week.
+    ## What changed
+    - Point one
+    - Point two
+    ## Who it affects
+    Students who **apply after** the new date.
+    Read the official notice: https://www.canada.ca/...
+
+
+----------------------------------------------------------------------
+ADDING A PHOTO
+----------------------------------------------------------------------
+
+Choose ONE of these and put it in the Photo column:
+
+  A) A Google Drive photo
+     - Upload the photo to Google Drive.
+     - Right-click it > Share > General access: "Anyone with the link" > Copy link.
+     - Paste that link in the Photo column.
+
+  B) A photo already online
+     - Paste the full image address (starting with https://).
+     - Only use photos you own or have permission to use.
+
+  C) A photo uploaded with the website
+     - Put the photo in the website's images/blog/ folder (e.g. pr-draw.jpg).
+     - Type just the file name in the Photo column: pr-draw.jpg
+
+No photo? That's fine. The blog shows a navy card with the gold maple leaf.
+Wide photos (landscape) look best.
+
+
+----------------------------------------------------------------------
+EDITING, HIDING, OR DELETING A POST
+----------------------------------------------------------------------
+
+  - Fix a typo: just edit the cell. The site updates within a few minutes.
+  - Hide a post: change Publish from Yes to No.
+  - Delete a post: delete the row.
+
+Note: each post's web address comes from its title. If you change a title,
+any old links you shared to that post will stop working, so after
+publishing it's better to fix small typos than to rewrite the title.
+
+
+----------------------------------------------------------------------
+GOOD TO KNOW
+----------------------------------------------------------------------
+
+  - The published sheet can be viewed by anyone who has its link, so only
+    put blog content in the Posts tab, never client information.
+  - Only people you share the sheet with (as editors) can change posts.
+  - Every post automatically shows a "General information only — not legal
+    advice" note and a "Book a Consultation" button.
+  - For news posts, link to the official IRCC or provincial announcement,
+    and double-check numbers and dates before publishing.
+  - If the blog ever says "Posts couldn't load", check that the sheet is
+    still published (File > Share > Publish to web) and that the link in
+    js/blog-config.js hasn't changed.

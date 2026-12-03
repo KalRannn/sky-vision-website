@@ -1,0 +1,49 @@
+HOW THE LATEST NEWS PAGE WORKS
+==============================
+
+The Latest News page fills itself with the most important Canadian immigration
+news from the last 3 months. Nobody needs to write or post anything.
+
+Where the news comes from (official sources only)
+  - IRCC news releases, backgrounders and statements (Government of Canada news API)
+  - IRCC notices (canada.ca notices page)
+  - Express Entry rounds of invitations (IRCC's draw data)
+  - Immigrate Manitoba (MPNP draws and notices)
+
+How it stays up to date
+  1. Every 6 hours, a GitHub Action (.github/workflows/update-news.yml) runs
+     scripts/update-news.mjs. It reads the sources above, keeps the last
+     3 months, ranks each item by importance, and saves data/news.json.
+     It only saves when something changed (or once a day).
+  2. The page reads data/news.json. If that file is missing or more than
+     30 hours old, the page also reads IRCC's news and Express Entry draws
+     directly, so it never goes stale.
+
+ONE-TIME SETUP ON GITHUB (after you push these files)
+  1. Make sure the .github folder was pushed (it is hidden on some computers;
+     "git add ." includes it).
+  2. On github.com, open your repository → Actions tab. If asked, click
+     "I understand my workflows, go ahead and enable them".
+  3. Click "Update immigration news" → "Run workflow" → Run workflow.
+     After about a minute, data/news.json appears and the page shows the
+     Manitoba draws and IRCC notices too.
+  4. If the run fails with "permission denied" when saving: Settings → Actions →
+     General → Workflow permissions → choose "Read and write permissions" → Save,
+     then run it again.
+
+Changing what counts as "important"
+  Open js/news-rules.js. Near the top you can change:
+  - WINDOW_DAYS  (90 = last 3 months)
+  - TOP_COUNT    (how many top stories to feature)
+  - MIN_SCORE    (raise it to hide more minor items)
+  - BOOSTS / PENALTIES  (words that make items more or less important)
+
+Run it on your own computer (optional, needs Node.js 18+):
+  node scripts/update-news.mjs
+
+Notes
+  - Headlines and summaries are the government's own wording, with a link to
+    the full announcement. They are general information, not legal advice.
+  - GitHub may pause scheduled workflows on public repositories with no
+    activity for 60 days. If that happens, the page keeps working from IRCC's
+    live feed; re-enable the workflow from the Actions tab.
