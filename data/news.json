@@ -1,0 +1,259 @@
+{
+ "generatedAt": "2026-12-04T06:43:29.939Z",
+ "windowDays": 90,
+ "sourcesOk": {
+  "newsreleases": true,
+  "backgrounders": true,
+  "statements": true,
+  "notices": true,
+  "eeRounds": true,
+  "manitoba": true
+ },
+ "top": [
+  "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
+  "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html",
+  "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html"
+ ],
+ "items": [
+  {
+   "title": "2027 provincial and territorial allocations under the international student cap",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
+   "date": "2026-12-01T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "For 2027, Immigration, Refugees and Citizenship Canada (IRCC) expects to issue up to 403,000 study permits , including 150,000 permits for new arrivals and 253,000 permit extensions for people already in Canada. This represents a decrease from the 2026 target…",
+   "topic": "Study permits",
+   "score": 141
+  },
+  {
+   "title": "Express Entry updates make it easier for top researchers to continue contributing to Canada’s innovation ecosystem",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/express-entry-updates-top-researchers-continue-contributing-canada-innovation-ecosystem.html",
+   "date": "2026-11-18T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "The Government of Canada has an ambitious talent attraction agenda focused on identifying and welcoming top talent in sustainable numbers to drive economic growth and innovation.",
+   "topic": "Express Entry",
+   "score": 107
+  },
+  {
+   "title": "Building a stronger Canada through a well-managed, predictable immigration system",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html",
+   "date": "2026-11-05T21:30:00.000Z",
+   "kind": "Backgrounder",
+   "source": "IRCC",
+   "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next…",
+   "topic": "PR & levels",
+   "score": 109
+  },
+  {
+   "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html",
+   "date": "2026-11-05T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "Targets for new temporary resident arrivals will stabilize at 370,000 for all three years of the 2027-2029 Levels Plan. These figures represent new temporary worker and student arrivals. Temporary resident targets provide stability and predictability for…",
+   "topic": "Work",
+   "score": 127
+  },
+  {
+   "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/new-penalties-for-fraudulent-and-unauthorized-immigration-and-citizenship-representatives.html",
+   "date": "2026-10-28T20:17:00.000Z",
+   "kind": "News release",
+   "source": "IRCC",
+   "summary": "The Government of Canada is committed to upholding the integrity of its immigration and citizenship systems and protecting applicants from fraud and exploitation. To help safeguard applicants from those who would take advantage of them, new penalties of up to…",
+   "topic": "Fraud protection",
+   "score": 106
+  },
+  {
+   "title": "Canada updates temporary measures for people affected by crises in Haiti and Sudan",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-temporary-measures-people-affected-crises-haiti-sudan.html",
+   "date": "2026-10-27T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "Canada remains deeply concerned by the humanitarian crises in Sudan and Haiti.",
+   "topic": "Refugees & humanitarian",
+   "score": 89
+  },
+  {
+   "title": "Canada refocusing Express Entry on top talent that drives economic growth",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html",
+   "date": "2026-10-16T15:02:27.000Z",
+   "kind": "News release",
+   "source": "IRCC",
+   "summary": "October 16, 2026—Kitchener, Ontario—Building a stronger Canada means restoring confidence in a well-managed immigration system that meets our economic needs. This includes attracting and retaining skilled talent to complement the Canadian workforce and drive…",
+   "topic": "Express Entry",
+   "score": 94
+  },
+  {
+   "title": "Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/canada-is-supporting-new-projects-to-promote-francophone-immigration-and-strengthen-francophone-minority-communities.html",
+   "date": "2026-09-29T12:33:00.000Z",
+   "kind": "News release",
+   "source": "IRCC",
+   "summary": "Collaboration is essential to addressing Canada’s workforce needs and responding to the realities facing Francophone communities. Given the challenges posed by labour shortages and the ongoing need to attract and retain talent, Canada is joining forces with…",
+   "topic": "Other",
+   "score": 63
+  },
+  {
+   "title": "Changes to the pre-removal risk assessment for Israel and Palestine",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/changes-pre-removal-risk-assessment-israel-palestine.html",
+   "date": "2026-09-29T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "Nationals and former residents of Israel and of Palestine may now be eligible to apply for pre-removal risk assessment (PRRA) if, between September 28, 2025, and September 29, 2026 , they received a final negative decision on",
+   "topic": "Refugees & humanitarian",
+   "score": 70
+  },
+  {
+   "title": "Government of Canada extends temporary border measures in response to Ebola disease outbreak",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-extends-border-measures-response-ebola-disease-outbreak.html",
+   "date": "2026-09-28T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "Ottawa, September 28 , 2026 —Canada remains deeply concerned about the ongoing Ebola outbreak in the Democratic Republic of Congo and the evolving risk of Ebola disease in neighbouring countries, including Uganda and South Sudan.",
+   "topic": "Visitors",
+   "score": 70
+  },
+  {
+   "title": "Supporting economic growth and stronger public services by maximizing the contributions of temporary workers already in Canada",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/economic-growth-public-services-contributions-temporary-workers.html",
+   "date": "2026-09-09T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "This measure is not a new pathway for workers to come to Canada. The Government of Canada remains committed to reducing the temporary population to less than 5% of the total population by the end of 2027.",
+   "topic": "Work",
+   "score": 63
+  }
+ ],
+ "eeDraws": [
+  {
+   "number": 456,
+   "date": "2026-11-26T12:00:00.000Z",
+   "name": "STEM occupations",
+   "invitations": 600,
+   "crs": 547
+  },
+  {
+   "number": 455,
+   "date": "2026-11-25T12:00:00.000Z",
+   "name": "French-Language proficiency 2026-Version 2",
+   "invitations": 6000,
+   "crs": 401
+  },
+  {
+   "number": 454,
+   "date": "2026-11-23T12:00:00.000Z",
+   "name": "Provincial Nominee Program",
+   "invitations": 1999,
+   "crs": 673
+  },
+  {
+   "number": 453,
+   "date": "2026-10-28T12:00:00.000Z",
+   "name": "Transport Occupations",
+   "invitations": 150,
+   "crs": 477
+  },
+  {
+   "number": 452,
+   "date": "2026-10-27T12:00:00.000Z",
+   "name": "French-Language proficiency 2026-Version 2",
+   "invitations": 5000,
+   "crs": 407
+  },
+  {
+   "number": 451,
+   "date": "2026-10-26T12:00:00.000Z",
+   "name": "Provincial Nominee Program",
+   "invitations": 792,
+   "crs": 761
+  },
+  {
+   "number": 450,
+   "date": "2026-10-16T12:00:00.000Z",
+   "name": "French-Language proficiency 2026-Version 2",
+   "invitations": 5000,
+   "crs": 435
+  },
+  {
+   "number": 449,
+   "date": "2026-10-15T12:00:00.000Z",
+   "name": "Canadian Experience Class",
+   "invitations": 2500,
+   "crs": 519
+  },
+  {
+   "number": 448,
+   "date": "2026-10-13T12:00:00.000Z",
+   "name": "Provincial Nominee Program",
+   "invitations": 752,
+   "crs": 772
+  },
+  {
+   "number": 447,
+   "date": "2026-10-01T12:00:00.000Z",
+   "name": "Trades Occupations",
+   "invitations": 3500,
+   "crs": 476
+  },
+  {
+   "number": 446,
+   "date": "2026-09-29T12:00:00.000Z",
+   "name": "Canadian Experience Class",
+   "invitations": 2000,
+   "crs": 518
+  },
+  {
+   "number": 445,
+   "date": "2026-09-28T12:00:00.000Z",
+   "name": "Provincial Nominee Program",
+   "invitations": 733,
+   "crs": 725
+  }
+ ],
+ "mbDraws": [
+  {
+   "number": 285,
+   "date": "2026-12-03T21:45:07.000Z",
+   "link": "https://immigratemanitoba.com/2026/12/expression-of-interest-draw-285/",
+   "invitations": 1229
+  },
+  {
+   "number": 284,
+   "date": "2026-11-19T21:00:09.000Z",
+   "link": "https://immigratemanitoba.com/2026/11/expression-of-interest-draw-284/",
+   "invitations": 1116
+  },
+  {
+   "number": 283,
+   "date": "2026-11-05T22:50:20.000Z",
+   "link": "https://immigratemanitoba.com/2026/11/expression-of-interest-draw-283/",
+   "invitations": 526
+  },
+  {
+   "number": 282,
+   "date": "2026-10-22T20:28:53.000Z",
+   "link": "https://immigratemanitoba.com/2026/10/expression-of-interest-draw-282/",
+   "invitations": 1304
+  },
+  {
+   "number": 281,
+   "date": "2026-10-08T22:10:37.000Z",
+   "link": "https://immigratemanitoba.com/2026/10/expression-of-interest-draw-281/",
+   "invitations": 340
+  },
+  {
+   "number": 280,
+   "date": "2026-09-24T19:58:54.000Z",
+   "link": "https://immigratemanitoba.com/2026/09/expression-of-interest-draw-280/",
+   "invitations": 474
+  },
+  {
+   "number": 279,
+   "date": "2026-09-10T20:47:56.000Z",
+   "link": "https://immigratemanitoba.com/2026/09/expression-of-interest-draw-279/",
+   "invitations": 793
+  }
+ ]
+}
