@@ -524,3 +524,5 @@ table.draws th .s{display:none}
   .dd-menu{width:100%;left:auto}
   .dd-cols{grid-template-columns:1fr}
 }
+.foot-social{display:flex;gap:8px;margin-top:16px}
+.foot-social .social{border-color:rgba(255,255,255,.35)}
