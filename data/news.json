@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:45:03.444Z",
+ "generatedAt": "2026-12-07T08:28:06.709Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -53,7 +53,7 @@
    "source": "IRCC",
    "summary": "Targets for new temporary resident arrivals will stabilize at 370,000 for all three years of the 2027-2029 Levels Plan. These figures represent new temporary worker and student arrivals. Temporary resident targets provide stability and predictability for…",
    "topic": "Work",
-   "score": 127
+   "score": 126
   },
   {
    "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
@@ -73,7 +73,7 @@
    "source": "IRCC",
    "summary": "Canada remains deeply concerned by the humanitarian crises in Sudan and Haiti.",
    "topic": "Refugees & humanitarian",
-   "score": 89
+   "score": 88
   },
   {
    "title": "Canada refocusing Express Entry on top talent that drives economic growth",
@@ -123,7 +123,7 @@
    "source": "IRCC",
    "summary": "This measure is not a new pathway for workers to come to Canada. The Government of Canada remains committed to reducing the temporary population to less than 5% of the total population by the end of 2027.",
    "topic": "Work",
-   "score": 63
+   "score": 62
   }
  ],
  "eeDraws": [
