@@ -208,20 +208,42 @@
   }
 
   /* ---------- load ---------- */
+  /* ---------- where to read the sheet ----------
+     Best: the sheet's normal share link (…/spreadsheets/d/<id>/edit…) with
+     "Anyone with the link can view". The blog then reads the live sheet,
+     so new posts appear right away and every visitor sees the same version.
+     Also works: the "Publish to web" CSV link (…/d/e/…/pub?output=csv), which
+     Google refreshes every few minutes. */
+  function sheetUrl() {
+    const u = String(CFG.sheetCsvUrl || '').trim();
+    const m = u.match(/docs\.google\.com\/spreadsheets\/d\/([A-Za-z0-9_-]{20,})/);   // a normal link (not /d/e/…)
+    const base = m ? `https://docs.google.com/spreadsheets/d/${m[1]}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(CFG.sheetTab || 'Posts')}` : u;
+    return base + (base.includes('?') ? '&' : '?') + 't=' + Date.now();
+  }
+
+  // Remember the last good copy for this visit, so a post someone just saw
+  // never "disappears" if Google briefly serves an older copy.
+  const CACHE_KEY = 'svblog:last', CACHE_MIN = 15;
+  const readCache = () => { try { const c = JSON.parse(sessionStorage.getItem(CACHE_KEY) || 'null'); return c && Date.now() - c.t < CACHE_MIN * 6e4 ? c.csv : null; } catch { return null; } };
+  const writeCache = csv => { try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), csv })); } catch { /* private mode */ } };
+
   async function load() {
     const slug = new URLSearchParams(location.search).get('post');
     const sample = !CFG.sheetCsvUrl;
     try {
-      let csv;
-      if (sample) csv = window.SKYVISION_SAMPLE_CSV || '';
+      let posts;
+      if (sample) posts = toPosts(parseCSV(window.SKYVISION_SAMPLE_CSV || ''), true);
       else {
-        const url = CFG.sheetCsvUrl + (CFG.sheetCsvUrl.includes('?') ? '&' : '?') + 't=' + Date.now();
-        const res = await fetch(url, { cache: 'no-store' });
+        const res = await fetch(sheetUrl(), { cache: 'no-store' });
         if (!res.ok) throw new Error('HTTP ' + res.status);
-        csv = await res.text();
-        if (/^\s*</.test(csv)) throw new Error('Not a CSV link');
+        const csv = await res.text();
+        if (/^\s*</.test(csv)) throw new Error('The sheet link did not return the posts — check it is shared or published (see HOW-TO-POST-ON-THE-BLOG.txt)');
+        posts = toPosts(parseCSV(csv), false);
+        const cached = readCache(), cachedPosts = cached ? toPosts(parseCSV(cached), false) : [];
+        const missingPost = slug && !posts.some(p => p.slug === slug) && cachedPosts.some(p => p.slug === slug);
+        if (missingPost || cachedPosts.length > posts.length) posts = cachedPosts;    // fresh copy is older than what this visitor just saw
+        else writeCache(csv);
       }
-      const posts = toPosts(parseCSV(csv), sample);
       els.status.hidden = true;
       if (sample) {
         els.notice.hidden = false;

@@ -41,22 +41,23 @@ PART 1 — ONE-TIME SETUP (about 10 minutes)
    That's it. From now on, the moment you set a post to published,
    today's date is filled in for you.
 
-5. Publish the sheet so the website can read it
-   - File > Share > Publish to web.
-   - Under "Link", change "Entire document" to "Posts",
-     and change "Web page" to "Comma-separated values (.csv)".
-   - Click Publish, then OK.
-   - Copy the link it shows (it ends in output=csv).
-   - Leave "Automatically republish when changes are made" switched on
-     (it's under "Published content and settings").
+5. Share the sheet so the website can read it
+   - Click the green Share button (top right of the sheet).
+   - Under "General access", change "Restricted" to "Anyone with the link",
+     and make sure the role next to it says "Viewer" (NOT Editor).
+   - Click "Copy link", then Done.
 
 6. Connect the link to the website (your web person can do this step)
    - Open the file js/blog-config.js.
    - Paste the link between the quotes on this line:
          sheetCsvUrl: "",
      so it looks like:
-         sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/....../pub?gid=0&single=true&output=csv",
-   - Save, and upload the updated file to the website host.
+         sheetCsvUrl: "https://docs.google.com/spreadsheets/d/1AbC...xyz/edit?usp=sharing",
+   - Save, and upload / push the updated file to the website host.
+
+   (A "File > Share > Publish to web" CSV link also works, but Google only
+   refreshes that copy every few minutes, so new posts can flicker in and
+   out for a short while. The normal share link above updates instantly.)
 
    Done. The sample posts disappear and the blog now shows your sheet.
 
@@ -85,8 +86,7 @@ the Post. Everything else is optional or automatic.
 Your name (Rashwinder Kaur) is shown as the author on every post
 automatically. The newest post appears large at the top of the blog.
 
-Your post appears on the website within about 5 minutes
-(Google takes a few minutes to update the published copy).
+Your post appears on the website as soon as you refresh the blog page.
 
 TIP: Write long posts in Google Docs or Notepad first. Then double-click
 the Post cell (so you see a blinking cursor INSIDE the cell) and paste.
@@ -156,7 +156,7 @@ Wide photos (landscape) look best.
 EDITING, HIDING, OR DELETING A POST
 ----------------------------------------------------------------------
 
-  - Fix a typo: just edit the cell. The site updates within a few minutes.
+  - Fix a typo: just edit the cell. The site updates on the next refresh.
   - Hide a post: untick Publish (or change Yes to No). If you publish it
     again later, it keeps its original date.
   - Change a post's date: just type a new date in its Date cell.
@@ -171,8 +171,8 @@ publishing it's better to fix small typos than to rewrite the title.
 GOOD TO KNOW
 ----------------------------------------------------------------------
 
-  - The published sheet can be viewed by anyone who has its link, so only
-    put blog content in the Posts tab, never client information.
+  - Anyone who has the sheet's link can VIEW it (not change it), so only
+    put blog content in this sheet, never client information.
   - Only people you share the sheet with (as editors) can change posts.
   - Every post automatically shows a "General information only — not legal
     advice" note and a "Book a Consultation" button.
@@ -182,5 +182,5 @@ GOOD TO KNOW
     step 4 was saved, and that the tab is still named "Posts". Posts still
     show without a date — the newest row appears first.
   - If the blog ever says "Posts couldn't load", check that the sheet is
-    still published (File > Share > Publish to web) and that the link in
-    js/blog-config.js hasn't changed.
+    still shared as "Anyone with the link" (Viewer), that the tab is still
+    named "Posts", and that the link in js/blog-config.js hasn't changed.

@@ -1,16 +1,24 @@
 /* =========================================================
    BLOG SETTINGS — the only file you need to edit for the blog
    =========================================================
-   1. In Google Sheets: File → Share → Publish to web
-   2. Choose the "Posts" tab and "Comma-separated values (.csv)", then Publish
-   3. Copy the link it gives you and paste it between the quotes below
-   (Full steps: HOW-TO-POST-ON-THE-BLOG.txt)
+   Recommended (posts appear instantly):
+   1. In the Google Sheet, click Share (top right)
+   2. Under "General access" choose "Anyone with the link" → Viewer
+   3. Click "Copy link" and paste it between the quotes below
+      (it looks like https://docs.google.com/spreadsheets/d/…/edit?usp=sharing)
 
-   While the link is empty, the blog shows clearly-marked SAMPLE posts
-   so you can see the design.
+   Also works: a File → Share → Publish to web link (CSV). Google only
+   refreshes that copy every few minutes, so new posts can flicker in
+   and out for a short while after you publish.
+
+   While the link is empty, the blog shows clearly-marked SAMPLE posts.
+   (Full steps: HOW-TO-POST-ON-THE-BLOG.txt)
 */
 window.SKYVISION_BLOG = {
-  sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTyBFS7tO4aKQKaLgHaZO3A1MRnblLaGx0Ge_EfYCjC25Ait1iDuUOXIsX67VbL_JP3ujBJyefH6YN1/pub?gid=0&single=true&output=csv",
+  sheetCsvUrl: "https://docs.google.com/spreadsheets/d/101knhCt-easN4KVph-OsARPus_56vYWyp0XlOwY5u8g/edit?usp=sharing",
+
+  // The tab the posts are on (used with the normal share link)
+  sheetTab: "Posts",
 
   // How many posts to show before the "Show more posts" button
   postsPerPage: 9,
