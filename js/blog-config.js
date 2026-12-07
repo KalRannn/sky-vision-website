@@ -10,11 +10,11 @@
    so you can see the design.
 */
 window.SKYVISION_BLOG = {
-  sheetCsvUrl: "",
+  sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTyBFS7tO4aKQKaLgHaZO3A1MRnblLaGx0Ge_EfYCjC25Ait1iDuUOXIsX67VbL_JP3ujBJyefH6YN1/pub?gid=0&single=true&output=csv",
 
   // How many posts to show before the "Show more posts" button
   postsPerPage: 9,
 
-  // Used when the Author column is left empty
-  defaultAuthor: "Sky Vision Immigration"
+  // Shown as the author on every post
+  author: "Rashwinder Kaur"
 };

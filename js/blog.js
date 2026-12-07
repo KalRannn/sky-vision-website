@@ -5,7 +5,7 @@
    Single post:  blog.html?post=the-post-slug
    ========================================================= */
 (() => {
-  const CFG = Object.assign({ sheetCsvUrl: '', postsPerPage: 9, defaultAuthor: 'Sky Vision Immigration' }, window.SKYVISION_BLOG || {});
+  const CFG = Object.assign({ sheetCsvUrl: '', postsPerPage: 9, author: 'Sky Vision Immigration' }, window.SKYVISION_BLOG || {});
   const $ = (s, el = document) => el.querySelector(s);
   const app = $('#blog-app');
   if (!app) return;
@@ -92,19 +92,21 @@
     if (!rows.length) return [];
     const head = rows[0].map(h => h.trim().toLowerCase());
     const col = (...names) => { for (const n of names) { const i = head.indexOf(n); if (i > -1) return i; } return -1; };
-    const C = { pub: col('publish', 'published', 'show'), date: col('date'), title: col('title'), cat: col('category'), author: col('author'),
+    const C = { pub: col('publish', 'published', 'show'), date: col('date'), title: col('title'), cat: col('category'),
                 sum: col('summary', 'excerpt'), photo: col('photo', 'image', 'photo link'), body: col('post', 'body', 'text', 'content') };
     const get = (r, k) => (C[k] > -1 ? (r[C[k]] || '') : '').trim();
     const seen = {};
-    return rows.slice(1).map(r => {
+    return rows.slice(1).map((r, row) => {
       const title = get(r, 'title'); if (!title) return null;
       if (!sample && C.pub > -1 && !/^(yes|y|true|1|x|✓|✔)$/i.test(get(r, 'pub'))) return null;
       const date = parseDate(get(r, 'date'));
       let slug = slugify(title); seen[slug] = (seen[slug] || 0) + 1; if (seen[slug] > 1) slug += '-' + seen[slug];
       const body = get(r, 'body');
       const summary = get(r, 'sum') || (plain(body).slice(0, 170).replace(/\s+\S*$/, '') + (plain(body).length > 170 ? '…' : ''));
-      return { title, slug, date, body, summary, cat: get(r, 'cat') || 'News', author: get(r, 'author') || CFG.defaultAuthor, photo: photoUrl(get(r, 'photo')) };
-    }).filter(Boolean).sort((a, b) => (b.date || 0) - (a.date || 0));
+      return { title, slug, date, body, summary, cat: get(r, 'cat') || 'News', author: CFG.author, photo: photoUrl(get(r, 'photo')), row };
+    }).filter(Boolean)
+      // newest first; a post with no date yet (just published) goes on top, then sheet order (lower rows = newer)
+      .sort((a, b) => (!a.date - !b.date) * -1 || (b.date || 0) - (a.date || 0) || b.row - a.row);
   }
 
   /* ---------- building blocks ---------- */
