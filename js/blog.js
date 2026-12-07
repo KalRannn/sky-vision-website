@@ -5,7 +5,7 @@
    Single post:  blog.html?post=the-post-slug
    ========================================================= */
 (() => {
-  const CFG = Object.assign({ sheetCsvUrl: '', postsPerPage: 9, author: 'Sky Vision Immigration' }, window.SKYVISION_BLOG || {});
+  const CFG = Object.assign({ sheetCsvUrl: '', postsPerPage: 9, author: 'Sky Vision Immigration', authorPhoto: '', authorTitle: '' }, window.SKYVISION_BLOG || {});
   const $ = (s, el = document) => el.querySelector(s);
   const app = $('#blog-app');
   if (!app) return;
@@ -114,7 +114,7 @@
     ? `<div class="cover ${cls}"><img src="${esc(p.photo)}" alt="" loading="lazy" onerror="this.remove()">${LEAF}</div>`
     : `<div class="cover cover-blank ${cls}">${LEAF}</div>`;
   const link = p => `blog.html?post=${encodeURIComponent(p.slug)}`;
-  const meta = p => `<div class="meta">${p.date ? `<span>📅 ${fmtDate(p.date)}</span>` : ''}<span>✍️ ${esc(p.author)}</span><span>⏱ ${readTime(p.body)} min read</span></div>`;
+  const meta = p => `<div class="meta">${p.date ? `<span>📅 ${fmtDate(p.date)}</span>` : ''}${CFG.authorPhoto ? `<span class="author-chip"><img src="${esc(CFG.authorPhoto)}" alt="" width="22" height="22">${esc(p.author)}</span>` : `<span>✍️ ${esc(p.author)}</span>`}<span>⏱ ${readTime(p.body)} min read</span></div>`;
   const card = (p, featured) => `
     <article class="post${featured ? ' featured' : ''}">
       <a href="${link(p)}" class="cover-link" tabindex="-1" aria-hidden="true">${cover(p)}</a>
@@ -192,6 +192,7 @@
         </div>
         <aside class="article-side">
           <div class="white-card">
+            ${CFG.authorPhoto ? `<div class="author-card"><img src="${esc(CFG.authorPhoto)}" alt="${esc(p.author)}" width="64" height="64"><div><small>Written by</small><b>${esc(p.author)}</b><small>${esc(CFG.authorTitle)}</small></div></div>` : ''}
             <h3>Questions about this?</h3>
             <p>Talk it through with us and leave with a clear plan for your situation.</p>
             <a href="consultation.html" class="btn btn-gold btn-block">Book a Consultation →</a>

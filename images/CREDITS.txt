@@ -1,0 +1,14 @@
+Photo credits
+-------------
+Stock photos are from Unsplash (https://unsplash.com) under the free Unsplash License
+(free for commercial use, no permission needed). Original IDs:
+
+hero-1.jpg  Toronto skyline at sunset        images.unsplash.com/photo-1507992781348-310259076fe0
+hero-2.jpg  Vancouver from the air            images.unsplash.com/photo-1647655806923-e8202f4f2b8c
+hero-3.jpg  Winnipeg sign and museum          images.unsplash.com/photo-1591658522986-9eb791d2a89a
+hero-4.jpg  Students at King's College Circle images.unsplash.com/photo-1793327744573-714904855fa0
+study.jpg   Students on a campus              images.unsplash.com/photo-1760111085279-6c4b6d831acc
+about.jpg   Winnipeg at dusk                  images.unsplash.com/photo-1666205421532-a6c78f65d271
+team.jpg    Consultation meeting              images.unsplash.com/photo-1714974528757-f63c72154a1b
+
+rashwinder-kaur.jpg / rashwinder-kaur-avatar.jpg — supplied by Sky Vision Immigration.

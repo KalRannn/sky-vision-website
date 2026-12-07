@@ -474,3 +474,31 @@ table.draws .nowrap{white-space:nowrap}
 @media (max-width:860px){ table.draws th,table.draws td{padding:8px 6px} .draws-grid .panel{padding:20px 16px} }
 table.draws th .s{display:none}
 @media (max-width:540px){ table.draws th .l{display:none} table.draws th .s{display:inline} table.draws{font-size:12.5px} }
+
+/* =========================================================
+   Consultant photo
+   ========================================================= */
+.consultant-card{display:grid;grid-template-columns:170px 1fr;gap:22px;align-items:start;margin-top:14px;padding:20px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.consultant-photo{width:170px;height:213px;object-fit:cover;object-position:center top;border-radius:14px;box-shadow:0 10px 26px rgba(11,34,64,.14)}
+.consultant-card .eyebrow{margin-bottom:4px}
+.consultant-card .name{font-weight:700;color:var(--ink);font-size:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:6px}
+.consultant-card .name span{color:var(--blue-label);font-size:15px}
+.consultant-card p{font-size:13.5px;color:var(--muted);margin:10px 0 16px}
+.detail-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.meet{display:grid;grid-template-columns:320px 1fr;gap:50px;align-items:center}
+.meet-photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:22px;box-shadow:0 22px 50px rgba(11,34,64,.18);position:relative}
+.meet h2 em{color:var(--gold-text);white-space:nowrap}
+.author-chip{display:inline-flex;align-items:center;gap:6px}
+.author-chip img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+.author-card{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.author-card img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.author-card b{display:block;color:var(--ink)}
+.author-card small{display:block;color:var(--muted);font-size:12.5px;line-height:1.35}
+@media (max-width:860px){
+  .meet{grid-template-columns:1fr;gap:26px}
+  .meet-photo{max-width:300px}
+}
+@media (max-width:540px){
+  .consultant-card{grid-template-columns:1fr}
+  .consultant-photo{width:150px;height:188px}
+}

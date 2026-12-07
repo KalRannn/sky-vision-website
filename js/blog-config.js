@@ -24,5 +24,7 @@ window.SKYVISION_BLOG = {
   postsPerPage: 9,
 
   // Shown as the author on every post
-  author: "Rashwinder Kaur"
+  author: "Rashwinder Kaur",
+  authorTitle: "RCIC-IRB · Founder, Sky Vision Immigration",
+  authorPhoto: "images/rashwinder-kaur-avatar.jpg"
 };
