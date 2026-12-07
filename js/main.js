@@ -112,22 +112,23 @@
     }));
   }
 
-  /* ---------- Consultation request summary ---------- */
+  /* ---------- Consultation request (sent with Netlify Forms) ---------- */
   const form = $('form.request');
   if (form) {
-    const out = $('.summary', form);
-    const pre = $('pre', out);
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      let ok = true;
-      $$('[required]', form).forEach(f => {
-        const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value));
-        f.closest('.field').classList.toggle('err', bad);
-        if (bad) ok = false;
-      });
-      if (!ok) { $('.field.err input', form)?.focus(); return; }
-      const v = name => form.elements[name].value.trim() || '—';
-      const text =
+    const out = $('.summary', form), pre = $('pre', out);
+    const sent = $('.request-sent'), errBox = $('.form-error', form), sendBtn = $('[data-send]', form);
+    const v = name => (form.elements[name] && form.elements[name].value.trim()) || '—';
+    const showSent = () => {
+      form.hidden = true; sent.hidden = false; sent.classList.add('in');
+      const name = v('name'), email = v('email');
+      if (name !== '—') $('[data-sent-text]', sent).textContent =
+        `Thank you, ${name.split(' ')[0]}. We’ve received your consultation request and will reply to ${email} to confirm a time, usually within one day.`;
+      sent.scrollIntoView({ behavior: 'smooth', block: 'center' }); sent.focus({ preventScroll: true });
+    };
+    // Visitors without JavaScript are sent back to consultation.html?sent=1 by Netlify
+    if (new URLSearchParams(location.search).get('sent') === '1') { form.hidden = true; sent.hidden = false; sent.classList.add('in'); }
+
+    const summaryText = () =>
 `Consultation request — SKY VISION IMMIGRATION
 
 Name: ${v('name')}
@@ -138,11 +139,42 @@ Preferred date: ${v('date')}
 
 About my goal:
 ${v('goal')}`;
+    // If sending fails (e.g. the site isn't on Netlify), show a copy-and-email fallback so nothing is lost
+    const showFallback = () => {
+      const text = summaryText();
       pre.textContent = text;
       const mail = $('[data-mail]', out);
       mail.href = `mailto:${mail.dataset.mail}?subject=${encodeURIComponent('Consultation request — ' + v('name'))}&body=${encodeURIComponent(text)}`;
       out.classList.add('show');
       out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      let ok = true;
+      $$('[required]', form).forEach(f => {
+        const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value));
+        f.closest('.field').classList.toggle('err', bad);
+        if (bad) ok = false;
+      });
+      if (!ok) { $('.field.err input', form)?.focus(); return; }
+
+      errBox.hidden = true; out.classList.remove('show');
+      sendBtn.disabled = true; const label = sendBtn.textContent; sendBtn.textContent = 'Sending…';
+      // Email subject the office sees, e.g. "Consultation request: Priya Singh — Study Permits"
+      form.elements.subject.value = `Consultation request: ${v('name')} — ${v('service')}`;
+      const body = new URLSearchParams(new FormData(form));
+      if (!body.has('form-name')) body.set('form-name', form.getAttribute('name') || 'consultation');
+      try {
+        const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        showSent();
+      } catch (err) {
+        console.error('Consultation request could not be sent:', err);
+        showFallback();
+      } finally {
+        sendBtn.disabled = false; sendBtn.textContent = label;
+      }
     });
     $('[data-copy]', form)?.addEventListener('click', async e => {
       try { await navigator.clipboard.writeText(pre.textContent); e.target.textContent = 'Copied ✓'; }
