@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T02:33:16.444Z",
+ "generatedAt": "2026-12-08T18:41:47.298Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -63,7 +63,7 @@
    "source": "IRCC",
    "summary": "The Government of Canada is committed to upholding the integrity of its immigration and citizenship systems and protecting applicants from fraud and exploitation. To help safeguard applicants from those who would take advantage of them, new penalties of up to…",
    "topic": "Fraud protection",
-   "score": 105
+   "score": 104
   },
   {
    "title": "Canada updates temporary measures for people affected by crises in Haiti and Sudan",
@@ -83,7 +83,7 @@
    "source": "IRCC",
    "summary": "October 16, 2026—Kitchener, Ontario—Building a stronger Canada means restoring confidence in a well-managed immigration system that meets our economic needs. This includes attracting and retaining skilled talent to complement the Canadian workforce and drive…",
    "topic": "Express Entry",
-   "score": 93
+   "score": 92
   },
   {
    "title": "Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities",
@@ -114,16 +114,6 @@
    "summary": "Ottawa, September 28 , 2026 —Canada remains deeply concerned about the ongoing Ebola outbreak in the Democratic Republic of Congo and the evolving risk of Ebola disease in neighbouring countries, including Uganda and South Sudan.",
    "topic": "Visitors",
    "score": 68
-  },
-  {
-   "title": "Supporting economic growth and stronger public services by maximizing the contributions of temporary workers already in Canada",
-   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/economic-growth-public-services-contributions-temporary-workers.html",
-   "date": "2026-09-09T12:00:00.000Z",
-   "kind": "Notice",
-   "source": "IRCC",
-   "summary": "This measure is not a new pathway for workers to come to Canada. The Government of Canada remains committed to reducing the temporary population to less than 5% of the total population by the end of 2027.",
-   "topic": "Work",
-   "score": 62
   }
  ],
  "eeDraws": [
