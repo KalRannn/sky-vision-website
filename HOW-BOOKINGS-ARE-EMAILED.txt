@@ -1,0 +1,43 @@
+HOW CONSULTATION BOOKINGS ARE EMAILED
+=====================================
+
+When someone fills in the form on the "Book a Consultation" page and presses
+Send, Netlify receives the request and emails it to info@skyvisionimmigration.com.
+The email's subject looks like:  Consultation request: Priya Singh — Work Permits
+Press Reply in your email app and the reply goes straight to the client.
+
+ONE-TIME SETUP IN NETLIFY (about 5 minutes)
+
+1. Push the updated website files to GitHub as usual. Netlify redeploys on its own.
+
+2. Turn on form detection
+   - Log in at app.netlify.com and open the Sky Vision site.
+   - Click "Forms" in the left menu.
+   - If you see "Enable form detection", click it.
+   - Then redeploy once so Netlify finds the form:
+     Deploys → Trigger deploy → Deploy site.
+   - Back in Forms, you should now see a form called "consultation".
+
+3. Send each booking to info@skyvisionimmigration.com
+   - In Forms, open "Submission notifications" (or "Form notifications").
+   - Add notification → Email notification.
+   - Email to notify: info@skyvisionimmigration.com
+   - Form: consultation  → Save.
+   - Netlify emails info@skyvisionimmigration.com once to confirm. Open that
+     email and click "Confirm". No bookings are emailed until this is done.
+
+4. Test it
+   - Go to the live site → Book a Consultation, fill in the form with your
+     own details, and press Send.
+   - You should see "Thank you — your request has been sent", and the email
+     should arrive within a minute or two. Check the spam folder the first time.
+
+GOOD TO KNOW
+  - Every booking is also saved in Netlify → Forms → consultation, so nothing
+    is lost even if an email goes to spam.
+  - Netlify filters spam automatically. Anything it flags appears under
+    "Spam submissions" in the same place.
+  - The form only sends on the live Netlify site. When you test locally (e.g.
+    Live Server in VS Code), it shows a copy-and-email fallback instead.
+  - To send bookings to another address as well, add a second email
+    notification in step 3.

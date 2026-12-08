@@ -526,3 +526,14 @@ table.draws th .s{display:none}
 }
 .foot-social{display:flex;gap:8px;margin-top:16px}
 .foot-social .social{border-color:rgba(255,255,255,.35)}
+
+/* ---------- RCIC-IRB credential (College insignia rules: no recolour/crop/stretch, clear space, name beside it) ---------- */
+.credential{display:inline-flex;flex-direction:column;align-items:flex-start;gap:6px;margin:14px 0 6px;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.credential-insignia{width:340px;max-width:100%;height:auto;display:block}
+.credential-name{font-weight:700;color:var(--ink);font-size:17px;padding-left:2px}
+.credential-verify{font-size:13.5px;font-weight:600;color:var(--blue-label);text-decoration:underline;max-width:340px}
+.consultant-card .credential{margin-top:6px}
+.panel .small a{color:var(--blue-label);font-weight:700;text-decoration:underline}
+.foot-bottom a{text-decoration:underline}
+@media (max-width:540px){ .credential{padding:12px 14px;width:100%} .credential-insignia{width:100%} }
+.consultant-card .credential{grid-column:1/-1;margin:4px 0 0}
