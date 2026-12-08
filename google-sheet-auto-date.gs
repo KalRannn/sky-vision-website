@@ -1,5 +1,5 @@
 /**
- * Sky Vision blog — automatic publish date
+ * SkyVision blog — automatic publish date
  *
  * Paste this into the blog Google Sheet:  Extensions → Apps Script.
  * (Full steps: HOW-TO-POST-ON-THE-BLOG.txt, Part 1, step 4.)

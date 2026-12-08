@@ -11,7 +11,7 @@ ONE-TIME SETUP IN NETLIFY (about 5 minutes)
 1. Push the updated website files to GitHub as usual. Netlify redeploys on its own.
 
 2. Turn on form detection
-   - Log in at app.netlify.com and open the Sky Vision site.
+   - Log in at app.netlify.com and open the SkyVision site.
    - Click "Forms" in the left menu.
    - If you see "Enable form detection", click it.
    - Then redeploy once so Netlify finds the form:

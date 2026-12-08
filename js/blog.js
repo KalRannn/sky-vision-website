@@ -1,11 +1,11 @@
 /* =========================================================
-   Sky Vision Immigration — blog powered by a Google Sheet
+   SkyVision Immigration — blog powered by a Google Sheet
    Reads the sheet's "Publish to web" CSV link (see js/blog-config.js)
    List view:    blog.html
    Single post:  blog.html?post=the-post-slug
    ========================================================= */
 (() => {
-  const CFG = Object.assign({ sheetCsvUrl: '', postsPerPage: 9, author: 'Sky Vision Immigration', authorPhoto: '', authorTitle: '' }, window.SKYVISION_BLOG || {});
+  const CFG = Object.assign({ sheetCsvUrl: '', postsPerPage: 9, author: 'SkyVision Immigration', authorPhoto: '', authorTitle: '' }, window.SKYVISION_BLOG || {});
   const $ = (s, el = document) => el.querySelector(s);
   const app = $('#blog-app');
   if (!app) return;
@@ -170,7 +170,7 @@
       els.article.innerHTML = `<div class="prose"><h2>We couldn’t find that post</h2><p>It may have been renamed or removed.</p><p><a class="text-link" href="blog.html">← Back to all posts</a></p></div>`;
       return;
     }
-    document.title = `${p.title} — Sky Vision Immigration`;
+    document.title = `${p.title} — SkyVision Immigration`;
     document.querySelector('meta[name="description"]')?.setAttribute('content', p.summary);
     els.heroKicker.textContent = p.cat;
     els.heroTitle.textContent = p.title;

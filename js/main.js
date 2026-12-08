@@ -1,5 +1,5 @@
 /* =========================================================
-   Sky Vision Immigration — shared scripts for every page
+   SkyVision Immigration — shared scripts for every page
    ========================================================= */
 (() => {
   document.documentElement.classList.remove('no-js');
@@ -129,7 +129,7 @@
     if (new URLSearchParams(location.search).get('sent') === '1') { form.hidden = true; sent.hidden = false; sent.classList.add('in'); }
 
     const summaryText = () =>
-`Consultation request — SKY VISION IMMIGRATION
+`Consultation request — SKYVISION IMMIGRATION
 
 Name: ${v('name')}
 Phone / WhatsApp: ${v('phone')}

@@ -1,5 +1,5 @@
 /* =========================================================
-   Sky Vision Immigration — Latest News rules
+   SkyVision Immigration — Latest News rules
    Shared by the website (js/news.js) and the automatic updater
    (scripts/update-news.mjs). Edit the lists below to change what
    counts as "important".

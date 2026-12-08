@@ -1,4 +1,4 @@
-HOW TO POST ON THE SKY VISION BLOG
+HOW TO POST ON THE SKYVISION BLOG
 ==================================
 
 The blog page reads its posts from a Google Sheet. Add a row to the sheet,
@@ -12,7 +12,7 @@ PART 1 — ONE-TIME SETUP (about 10 minutes)
 
 1. Create the sheet
    - Go to sheets.google.com and start a blank spreadsheet.
-   - Name it something like "Sky Vision Blog".
+   - Name it something like "SkyVision Blog".
    - File > Import > Upload > choose blog-template.csv (it's in the website folder)
      > Import location: "Replace current sheet" > Import data.
    - Rename the tab at the bottom to "Posts" (double-click the tab name).

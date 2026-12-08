@@ -1,5 +1,5 @@
 /* =========================================================
-   Sky Vision Immigration — Latest News page
+   SkyVision Immigration — Latest News page
    1. Loads data/news.json (refreshed every 6 hours by GitHub Actions)
    2. If that file is missing or more than 30 hours old, it also reads
       IRCC's news feed and Express Entry draws directly, so the page
