@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:28:06.709Z",
+ "generatedAt": "2026-12-08T02:33:16.444Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -33,7 +33,7 @@
    "source": "IRCC",
    "summary": "The Government of Canada has an ambitious talent attraction agenda focused on identifying and welcoming top talent in sustainable numbers to drive economic growth and innovation.",
    "topic": "Express Entry",
-   "score": 106
+   "score": 105
   },
   {
    "title": "Building a stronger Canada through a well-managed, predictable immigration system",
@@ -43,7 +43,7 @@
    "source": "IRCC",
    "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next…",
    "topic": "PR & levels",
-   "score": 108
+   "score": 107
   },
   {
    "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
@@ -113,7 +113,7 @@
    "source": "IRCC",
    "summary": "Ottawa, September 28 , 2026 —Canada remains deeply concerned about the ongoing Ebola outbreak in the Democratic Republic of Congo and the evolving risk of Ebola disease in neighbouring countries, including Uganda and South Sudan.",
    "topic": "Visitors",
-   "score": 69
+   "score": 68
   },
   {
    "title": "Supporting economic growth and stronger public services by maximizing the contributions of temporary workers already in Canada",
@@ -127,6 +127,13 @@
   }
  ],
  "eeDraws": [
+  {
+   "number": 457,
+   "date": "2026-12-07T12:00:00.000Z",
+   "name": "Provincial Nominee Program",
+   "invitations": 717,
+   "crs": 688
+  },
   {
    "number": 456,
    "date": "2026-11-26T12:00:00.000Z",
@@ -203,13 +210,6 @@
    "name": "Canadian Experience Class",
    "invitations": 2000,
    "crs": 518
-  },
-  {
-   "number": 445,
-   "date": "2026-09-28T12:00:00.000Z",
-   "name": "Provincial Nominee Program",
-   "invitations": 733,
-   "crs": 725
   }
  ],
  "mbDraws": [
