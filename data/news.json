@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:16:45.375Z",
+ "generatedAt": "2026-12-10T22:59:55.510Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -11,10 +11,20 @@
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
-  "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html",
-  "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html"
+  "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/",
+  "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html"
  ],
  "items": [
+  {
+   "title": "Update: 2025 Temporary Public Policy to Facilitate Work Permits for Prospective Provincial Nominee Program Candidates",
+   "link": "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/",
+   "date": "2026-12-10T19:03:28.000Z",
+   "kind": "Manitoba",
+   "source": "Immigrate Manitoba",
+   "summary": "The Manitoba Provincial Nominee Program (MPNP) continues to conduct targeted Expression of Interest (EOI) draws to invite individuals who were issued Support Letters under the Temporary Public Policy to Facilitate Work…",
+   "topic": "Manitoba & PNP",
+   "score": 128
+  },
   {
    "title": "2027 provincial and territorial allocations under the international student cap",
    "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
@@ -43,7 +53,7 @@
    "source": "IRCC",
    "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next…",
    "topic": "PR & levels",
-   "score": 107
+   "score": 106
   },
   {
    "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
