@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T11:37:31.414Z",
+ "generatedAt": "2026-12-10T03:16:45.375Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -53,7 +53,7 @@
    "source": "IRCC",
    "summary": "Targets for new temporary resident arrivals will stabilize at 370,000 for all three years of the 2027-2029 Levels Plan. These figures represent new temporary worker and student arrivals. Temporary resident targets provide stability and predictability for…",
    "topic": "Work",
-   "score": 126
+   "score": 125
   },
   {
    "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
@@ -73,7 +73,7 @@
    "source": "IRCC",
    "summary": "Canada remains deeply concerned by the humanitarian crises in Sudan and Haiti.",
    "topic": "Refugees & humanitarian",
-   "score": 88
+   "score": 87
   },
   {
    "title": "Canada refocusing Express Entry on top talent that drives economic growth",
@@ -117,6 +117,13 @@
   }
  ],
  "eeDraws": [
+  {
+   "number": 458,
+   "date": "2026-12-09T12:00:00.000Z",
+   "name": "Canadian Experience Class",
+   "invitations": 6000,
+   "crs": 550
+  },
   {
    "number": 457,
    "date": "2026-12-07T12:00:00.000Z",
@@ -193,13 +200,6 @@
    "name": "Trades Occupations",
    "invitations": 3500,
    "crs": 476
-  },
-  {
-   "number": 446,
-   "date": "2026-09-29T12:00:00.000Z",
-   "name": "Canadian Experience Class",
-   "invitations": 2000,
-   "crs": 518
   }
  ],
  "mbDraws": [
@@ -238,12 +238,6 @@
    "date": "2026-09-24T19:58:54.000Z",
    "link": "https://immigratemanitoba.com/2026/09/expression-of-interest-draw-280/",
    "invitations": 474
-  },
-  {
-   "number": 279,
-   "date": "2026-09-10T20:47:56.000Z",
-   "link": "https://immigratemanitoba.com/2026/09/expression-of-interest-draw-279/",
-   "invitations": 793
   }
  ]
 }
