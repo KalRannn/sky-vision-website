@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T22:59:55.510Z",
+ "generatedAt": "2026-12-11T15:19:32.296Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -15,6 +15,16 @@
   "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html"
  ],
  "items": [
+  {
+   "title": "Temporary Technical Issues",
+   "link": "https://immigratemanitoba.com/2026/12/temporary-technical-issues-5/",
+   "date": "2026-12-11T14:53:48.000Z",
+   "kind": "Manitoba",
+   "source": "Immigrate Manitoba",
+   "summary": "The Manitoba Provincial Nominee Program (MPNP) login page is temporarily unavailable. The technical team is working to fix the issue as quickly as possible.",
+   "topic": "Manitoba & PNP",
+   "score": 40
+  },
   {
    "title": "Update: 2025 Temporary Public Policy to Facilitate Work Permits for Prospective Provincial Nominee Program Candidates",
    "link": "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/",
@@ -43,7 +53,7 @@
    "source": "IRCC",
    "summary": "The Government of Canada has an ambitious talent attraction agenda focused on identifying and welcoming top talent in sustainable numbers to drive economic growth and innovation.",
    "topic": "Express Entry",
-   "score": 105
+   "score": 104
   },
   {
    "title": "Building a stronger Canada through a well-managed, predictable immigration system",
@@ -73,7 +83,7 @@
    "source": "IRCC",
    "summary": "The Government of Canada is committed to upholding the integrity of its immigration and citizenship systems and protecting applicants from fraud and exploitation. To help safeguard applicants from those who would take advantage of them, new penalties of up to…",
    "topic": "Fraud protection",
-   "score": 104
+   "score": 103
   },
   {
    "title": "Canada updates temporary measures for people affected by crises in Haiti and Sudan",
@@ -93,7 +103,7 @@
    "source": "IRCC",
    "summary": "October 16, 2026—Kitchener, Ontario—Building a stronger Canada means restoring confidence in a well-managed immigration system that meets our economic needs. This includes attracting and retaining skilled talent to complement the Canadian workforce and drive…",
    "topic": "Express Entry",
-   "score": 92
+   "score": 91
   },
   {
    "title": "Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities",
@@ -123,7 +133,7 @@
    "source": "IRCC",
    "summary": "Ottawa, September 28 , 2026 —Canada remains deeply concerned about the ongoing Ebola outbreak in the Democratic Republic of Congo and the evolving risk of Ebola disease in neighbouring countries, including Uganda and South Sudan.",
    "topic": "Visitors",
-   "score": 68
+   "score": 67
   }
  ],
  "eeDraws": [
