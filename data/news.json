@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:43:19.657Z",
+ "generatedAt": "2026-12-13T04:37:30.001Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -15,16 +15,6 @@
   "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html"
  ],
  "items": [
-  {
-   "title": "Temporary Technical Issues",
-   "link": "https://immigratemanitoba.com/2026/12/temporary-technical-issues-5/",
-   "date": "2026-12-11T14:53:48.000Z",
-   "kind": "Manitoba",
-   "source": "Immigrate Manitoba",
-   "summary": "The Manitoba Provincial Nominee Program (MPNP) login page is temporarily unavailable. The technical team is working to fix the issue as quickly as possible.",
-   "topic": "Manitoba & PNP",
-   "score": 40
-  },
   {
    "title": "Update: 2025 Temporary Public Policy to Facilitate Work Permits for Prospective Provincial Nominee Program Candidates",
    "link": "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/",
@@ -73,7 +63,7 @@
    "source": "IRCC",
    "summary": "Targets for new temporary resident arrivals will stabilize at 370,000 for all three years of the 2027-2029 Levels Plan. These figures represent new temporary worker and student arrivals. Temporary resident targets provide stability and predictability for…",
    "topic": "Work",
-   "score": 125
+   "score": 124
   },
   {
    "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
@@ -93,7 +83,7 @@
    "source": "IRCC",
    "summary": "Canada remains deeply concerned by the humanitarian crises in Sudan and Haiti.",
    "topic": "Refugees & humanitarian",
-   "score": 87
+   "score": 86
   },
   {
    "title": "Canada refocusing Express Entry on top talent that drives economic growth",
