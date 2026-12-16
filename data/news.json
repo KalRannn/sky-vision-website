@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:40:24.847Z",
+ "generatedAt": "2026-12-16T21:11:28.422Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -63,7 +63,7 @@
    "source": "IRCC",
    "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next…",
    "topic": "PR & levels",
-   "score": 105
+   "score": 104
   },
   {
    "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
@@ -137,6 +137,13 @@
   }
  ],
  "eeDraws": [
+  {
+   "number": 460,
+   "date": "2026-12-16T12:00:00.000Z",
+   "name": "French-Language proficiency 2026-Version 2",
+   "invitations": 3000,
+   "crs": 424
+  },
   {
    "number": 459,
    "date": "2026-12-14T12:00:00.000Z",
@@ -213,13 +220,6 @@
    "name": "Canadian Experience Class",
    "invitations": 2500,
    "crs": 519
-  },
-  {
-   "number": 448,
-   "date": "2026-10-13T12:00:00.000Z",
-   "name": "Provincial Nominee Program",
-   "invitations": 752,
-   "crs": 772
   }
  ],
  "mbDraws": [
