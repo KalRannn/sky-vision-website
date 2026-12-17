@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:21:05.110Z",
+ "generatedAt": "2026-12-17T22:12:28.683Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -138,6 +138,13 @@
  ],
  "eeDraws": [
   {
+   "number": 461,
+   "date": "2026-12-17T12:00:00.000Z",
+   "name": "Researchers with Canadian Work Experience",
+   "invitations": 500,
+   "crs": 518
+  },
+  {
    "number": 460,
    "date": "2026-12-16T12:00:00.000Z",
    "name": "French-Language proficiency 2026-Version 2",
@@ -213,16 +220,15 @@
    "name": "French-Language proficiency 2026-Version 2",
    "invitations": 5000,
    "crs": 435
-  },
-  {
-   "number": 449,
-   "date": "2026-10-15T12:00:00.000Z",
-   "name": "Canadian Experience Class",
-   "invitations": 2500,
-   "crs": 519
   }
  ],
  "mbDraws": [
+  {
+   "number": 286,
+   "date": "2026-12-17T21:00:57.000Z",
+   "link": "https://immigratemanitoba.com/2026/12/expression-of-interest-draw-286/",
+   "invitations": 424
+  },
   {
    "number": 285,
    "date": "2026-12-03T21:45:07.000Z",
