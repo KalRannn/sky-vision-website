@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:56:53.354Z",
+ "generatedAt": "2026-12-18T22:08:03.370Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -10,11 +10,21 @@
   "manitoba": true
  },
  "top": [
+  "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
-  "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/",
-  "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html"
+  "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/"
  ],
  "items": [
+  {
+   "title": "Canada is taking steps to responsibly manage our resettlement programs",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
+   "date": "2026-12-18T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "Canada will continue to welcome refugees through the PSR program during this temporary pause, in line with the admissions targets set out in the 2027–2029 Immigration Levels Plan , which increased to 17,550 this year.",
+   "topic": "Refugees & humanitarian",
+   "score": 147
+  },
   {
    "title": "Important Update for Manitoba Provincial Nominee Program – Business Investor Stream",
    "link": "https://immigratemanitoba.com/2026/12/important-update-for-manitoba-provincial-nominee-program-business-investor-stream/",
