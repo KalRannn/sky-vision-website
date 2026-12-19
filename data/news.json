@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:24:17.307Z",
+ "generatedAt": "2026-12-19T12:26:00.571Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": false
+  "manitoba": true
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -73,7 +73,7 @@
    "source": "IRCC",
    "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next…",
    "topic": "PR & levels",
-   "score": 104
+   "score": 103
   },
   {
    "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
