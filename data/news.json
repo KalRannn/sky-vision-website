@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:08:03.370Z",
+ "generatedAt": "2026-12-19T05:24:17.307Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": true
+  "manitoba": false
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -83,7 +83,7 @@
    "source": "IRCC",
    "summary": "Targets for new temporary resident arrivals will stabilize at 370,000 for all three years of the 2027-2029 Levels Plan. These figures represent new temporary worker and student arrivals. Temporary resident targets provide stability and predictability for…",
    "topic": "Work",
-   "score": 123
+   "score": 122
   },
   {
    "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
@@ -103,7 +103,7 @@
    "source": "IRCC",
    "summary": "Canada remains deeply concerned by the humanitarian crises in Sudan and Haiti.",
    "topic": "Refugees & humanitarian",
-   "score": 85
+   "score": 84
   },
   {
    "title": "Canada refocusing Express Entry on top talent that drives economic growth",
