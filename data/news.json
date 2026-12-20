@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:32:29.434Z",
+ "generatedAt": "2026-12-20T21:43:18.925Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": false
+  "manitoba": true
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
