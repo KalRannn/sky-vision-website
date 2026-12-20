@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:14:18.615Z",
+ "generatedAt": "2026-12-20T12:32:29.434Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": true
+  "manitoba": false
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -93,7 +93,7 @@
    "source": "IRCC",
    "summary": "The Government of Canada is committed to upholding the integrity of its immigration and citizenship systems and protecting applicants from fraud and exploitation. To help safeguard applicants from those who would take advantage of them, new penalties of up to…",
    "topic": "Fraud protection",
-   "score": 101
+   "score": 100
   },
   {
    "title": "Canada updates temporary measures for people affected by crises in Haiti and Sudan",
