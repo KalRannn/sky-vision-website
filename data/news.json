@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:15:57.739Z",
+ "generatedAt": "2026-12-23T06:11:39.596Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": true
+  "manitoba": false
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -33,7 +33,7 @@
    "source": "IRCC",
    "summary": "Canada will continue to welcome refugees through the PSR program during this temporary pause, in line with the admissions targets set out in the 2027–2029 Immigration Levels Plan , which increased to 17,550 this year.",
    "topic": "Refugees & humanitarian",
-   "score": 146
+   "score": 145
   },
   {
    "title": "Important Update for Manitoba Provincial Nominee Program – Business Investor Stream",
@@ -43,7 +43,7 @@
    "source": "Immigrate Manitoba",
    "summary": "Changes to the Business Investor Stream Entrepreneur Pathway Business Performance Agreement The Manitoba Provincial Nominee Program (MPNP) has updated the Business Performance Agreement (BPA) under the Entrepreneur…",
    "topic": "Manitoba & PNP",
-   "score": 103
+   "score": 102
   },
   {
    "title": "Update: 2025 Temporary Public Policy to Facilitate Work Permits for Prospective Provincial Nominee Program Candidates",
@@ -73,7 +73,7 @@
    "source": "IRCC",
    "summary": "The Government of Canada has an ambitious talent attraction agenda focused on identifying and welcoming top talent in sustainable numbers to drive economic growth and innovation.",
    "topic": "Express Entry",
-   "score": 101
+   "score": 100
   },
   {
    "title": "Building a stronger Canada through a well-managed, predictable immigration system",
@@ -123,7 +123,7 @@
    "source": "IRCC",
    "summary": "October 16, 2026—Kitchener, Ontario—Building a stronger Canada means restoring confidence in a well-managed immigration system that meets our economic needs. This includes attracting and retaining skilled talent to complement the Canadian workforce and drive…",
    "topic": "Express Entry",
-   "score": 88
+   "score": 87
   },
   {
    "title": "Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities",
@@ -153,7 +153,7 @@
    "source": "IRCC",
    "summary": "Ottawa, September 28 , 2026 —Canada remains deeply concerned about the ongoing Ebola outbreak in the Democratic Republic of Congo and the evolving risk of Ebola disease in neighbouring countries, including Uganda and South Sudan.",
    "topic": "Visitors",
-   "score": 64
+   "score": 63
   }
  ],
  "eeDraws": [
