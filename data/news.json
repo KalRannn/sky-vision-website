@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:58:39.280Z",
+ "generatedAt": "2026-12-23T23:10:23.803Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": false
+  "manitoba": true
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -15,6 +15,16 @@
   "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/"
  ],
  "items": [
+  {
+   "title": "Canada extends temporary measure to support workers and employers in Quebec",
+   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-extends-temporary-measure-support-workers-employers-quebec.html",
+   "date": "2026-12-23T12:00:00.000Z",
+   "kind": "Notice",
+   "source": "IRCC",
+   "summary": "Canada is working to return immigration to sustainable levels while attracting and retaining the talent our businesses and communities need to help grow the economy. That’s why we introduced a temporary measure to support Quebec workers pursuing permanent…",
+   "topic": "Work",
+   "score": 92
+  },
   {
    "title": "Manitoba Workforce Transition Bridge Temporary Public Policy: Support Letter Application Portal Now Open",
    "link": "https://immigratemanitoba.com/2026/12/manitoba-workforce-transition-bridge-temporary-public-policy-support-letter-application-portal-now-open/",
@@ -278,12 +288,6 @@
    "date": "2026-10-08T22:10:37.000Z",
    "link": "https://immigratemanitoba.com/2026/10/expression-of-interest-draw-281/",
    "invitations": 340
-  },
-  {
-   "number": 280,
-   "date": "2026-09-24T19:58:54.000Z",
-   "link": "https://immigratemanitoba.com/2026/09/expression-of-interest-draw-280/",
-   "invitations": 474
   }
  ]
 }
