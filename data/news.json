@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T18:52:55.332Z",
+ "generatedAt": "2026-12-25T06:19:56.369Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": true
+  "manitoba": false
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -23,7 +23,7 @@
    "source": "IRCC",
    "summary": "Canada is working to return immigration to sustainable levels while attracting and retaining the talent our businesses and communities need to help grow the economy. That’s why we introduced a temporary measure to support Quebec workers pursuing permanent…",
    "topic": "Work",
-   "score": 92
+   "score": 91
   },
   {
    "title": "Manitoba Workforce Transition Bridge Temporary Public Policy: Support Letter Application Portal Now Open",
@@ -103,7 +103,7 @@
    "source": "IRCC",
    "summary": "Targets for new temporary resident arrivals will stabilize at 370,000 for all three years of the 2027-2029 Levels Plan. These figures represent new temporary worker and student arrivals. Temporary resident targets provide stability and predictability for…",
    "topic": "Work",
-   "score": 121
+   "score": 120
   },
   {
    "title": "New penalties for fraudulent and unauthorized immigration and citizenship representatives",
@@ -123,7 +123,7 @@
    "source": "IRCC",
    "summary": "Canada remains deeply concerned by the humanitarian crises in Sudan and Haiti.",
    "topic": "Refugees & humanitarian",
-   "score": 83
+   "score": 82
   },
   {
    "title": "Canada refocusing Express Entry on top talent that drives economic growth",
