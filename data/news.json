@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:56:16.844Z",
+ "generatedAt": "2026-12-27T13:31:41.690Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": true
+  "manitoba": false
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -63,7 +63,7 @@
    "source": "Immigrate Manitoba",
    "summary": "The Manitoba Provincial Nominee Program (MPNP) continues to conduct targeted Expression of Interest (EOI) draws to invite individuals who were issued Support Letters under the Temporary Public Policy to Facilitate Work…",
    "topic": "Manitoba & PNP",
-   "score": 123
+   "score": 122
   },
   {
    "title": "2027 provincial and territorial allocations under the international student cap",
@@ -153,16 +153,6 @@
    "source": "IRCC",
    "summary": "Nationals and former residents of Israel and of Palestine may now be eligible to apply for pre-removal risk assessment (PRRA) if, between September 28, 2025, and September 29, 2026 , they received a final negative decision on",
    "topic": "Refugees & humanitarian",
-   "score": 62
-  },
-  {
-   "title": "Government of Canada extends temporary border measures in response to Ebola disease outbreak",
-   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-extends-border-measures-response-ebola-disease-outbreak.html",
-   "date": "2026-09-28T12:00:00.000Z",
-   "kind": "Notice",
-   "source": "IRCC",
-   "summary": "Ottawa, September 28 , 2026 —Canada remains deeply concerned about the ongoing Ebola outbreak in the Democratic Republic of Congo and the evolving risk of Ebola disease in neighbouring countries, including Uganda and South Sudan.",
-   "topic": "Visitors",
    "score": 62
   }
  ],
