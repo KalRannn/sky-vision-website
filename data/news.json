@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:52:17.190Z",
+ "generatedAt": "2026-12-28T22:37:26.336Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -93,7 +93,7 @@
    "source": "IRCC",
    "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next…",
    "topic": "PR & levels",
-   "score": 101
+   "score": 100
   },
   {
    "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
@@ -134,26 +134,6 @@
    "summary": "October 16, 2026—Kitchener, Ontario—Building a stronger Canada means restoring confidence in a well-managed immigration system that meets our economic needs. This includes attracting and retaining skilled talent to complement the Canadian workforce and drive…",
    "topic": "Express Entry",
    "score": 86
-  },
-  {
-   "title": "Canada is supporting new projects to promote Francophone immigration and strengthen Francophone minority communities",
-   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/09/canada-is-supporting-new-projects-to-promote-francophone-immigration-and-strengthen-francophone-minority-communities.html",
-   "date": "2026-09-29T12:33:00.000Z",
-   "kind": "News release",
-   "source": "IRCC",
-   "summary": "Collaboration is essential to addressing Canada’s workforce needs and responding to the realities facing Francophone communities. Given the challenges posed by labour shortages and the ongoing need to attract and retain talent, Canada is joining forces with…",
-   "topic": "Other",
-   "score": 55
-  },
-  {
-   "title": "Changes to the pre-removal risk assessment for Israel and Palestine",
-   "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/changes-pre-removal-risk-assessment-israel-palestine.html",
-   "date": "2026-09-29T12:00:00.000Z",
-   "kind": "Notice",
-   "source": "IRCC",
-   "summary": "Nationals and former residents of Israel and of Palestine may now be eligible to apply for pre-removal risk assessment (PRRA) if, between September 28, 2025, and September 29, 2026 , they received a final negative decision on",
-   "topic": "Refugees & humanitarian",
-   "score": 62
   }
  ],
  "eeDraws": [
