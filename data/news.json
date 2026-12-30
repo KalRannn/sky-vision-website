@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:43:57.315Z",
+ "generatedAt": "2026-12-30T19:40:35.612Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -15,6 +15,16 @@
   "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/"
  ],
  "items": [
+  {
+   "title": "New Temporary Public Policy to Support Manitoba’s Workforce Strategy",
+   "link": "https://immigratemanitoba.com/2026/12/new-temporary-public-policy-to-support-manitobas-workforce-strategy/",
+   "date": "2026-12-30T16:41:59.000Z",
+   "kind": "Manitoba",
+   "source": "Immigrate Manitoba",
+   "summary": "The Government of Manitoba is working with Immigration, Refugees and Citizenship Canada (IRCC) to implement the Public Policy to Support Manitoba’s Workforce Strategy (the public policy), a new temporary public policy…",
+   "topic": "Manitoba & PNP",
+   "score": 110
+  },
   {
    "title": "Canada extends temporary measure to support workers and employers in Quebec",
    "link": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-extends-temporary-measure-support-workers-employers-quebec.html",
@@ -63,7 +73,7 @@
    "source": "Immigrate Manitoba",
    "summary": "The Manitoba Provincial Nominee Program (MPNP) continues to conduct targeted Expression of Interest (EOI) draws to invite individuals who were issued Support Letters under the Temporary Public Policy to Facilitate Work…",
    "topic": "Manitoba & PNP",
-   "score": 122
+   "score": 121
   },
   {
    "title": "2027 provincial and territorial allocations under the international student cap",
