@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:05:33.786Z",
+ "generatedAt": "2026-12-30T06:43:57.315Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -73,7 +73,7 @@
    "source": "IRCC",
    "summary": "For 2027, Immigration, Refugees and Citizenship Canada (IRCC) expects to issue up to 403,000 study permits , including 150,000 permits for new arrivals and 253,000 permit extensions for people already in Canada. This represents a decrease from the 2026 target…",
    "topic": "Study permits",
-   "score": 133
+   "score": 132
   },
   {
    "title": "Express Entry updates make it easier for top researchers to continue contributing to Canada’s innovation ecosystem",
