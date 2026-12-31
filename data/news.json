@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:40:53.395Z",
+ "generatedAt": "2026-12-31T19:56:58.151Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -15,6 +15,16 @@
   "https://immigratemanitoba.com/2026/12/update-2025-temporary-public-policy-to-facilitate-work-permits-for-prospective-provincial-nominee-program-candidates-2/"
  ],
  "items": [
+  {
+   "title": "Update: Temporary Technical Issues Resolved",
+   "link": "https://immigratemanitoba.com/2026/12/update-temporary-technical-issues-resolved-2/",
+   "date": "2026-12-31T17:55:25.000Z",
+   "kind": "Manitoba",
+   "source": "Immigrate Manitoba",
+   "summary": "The technical issues affecting the Manitoba Provincial Nominee Program (MPNP) login page, reported on December 31, 2026, have been resolved. We apologize for any inconvenience this may have caused.",
+   "topic": "Manitoba & PNP",
+   "score": 50
+  },
   {
    "title": "New Temporary Public Policy to Support Manitoba’s Workforce Strategy",
    "link": "https://immigratemanitoba.com/2026/12/new-temporary-public-policy-to-support-manitobas-workforce-strategy/",
@@ -103,7 +113,7 @@
    "source": "IRCC",
    "summary": "An immigration system that is well-managed, efficient and focused on our economic needs is key to building Canada strong. Every year, Canada tables an immigration levels plan outlining the targets for temporary and permanent resident admissions for the next…",
    "topic": "PR & levels",
-   "score": 100
+   "score": 99
   },
   {
    "title": "Supplementary Information for the 2027-2029 Immigration Levels Plan",
@@ -233,6 +243,12 @@
   }
  ],
  "mbDraws": [
+  {
+   "number": 287,
+   "date": "2026-12-31T17:44:14.000Z",
+   "link": "https://immigratemanitoba.com/2026/12/expression-of-interest-draw-287/",
+   "invitations": 76
+  },
   {
    "number": 286,
    "date": "2026-12-17T21:00:57.000Z",
