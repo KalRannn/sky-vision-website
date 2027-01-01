@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:56:58.151Z",
+ "generatedAt": "2027-01-01T07:08:10.450Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -33,7 +33,7 @@
    "source": "Immigrate Manitoba",
    "summary": "The Government of Manitoba is working with Immigration, Refugees and Citizenship Canada (IRCC) to implement the Public Policy to Support Manitoba’s Workforce Strategy (the public policy), a new temporary public policy…",
    "topic": "Manitoba & PNP",
-   "score": 110
+   "score": 109
   },
   {
    "title": "Canada extends temporary measure to support workers and employers in Quebec",
@@ -63,7 +63,7 @@
    "source": "IRCC",
    "summary": "Canada will continue to welcome refugees through the PSR program during this temporary pause, in line with the admissions targets set out in the 2027–2029 Immigration Levels Plan , which increased to 17,550 this year.",
    "topic": "Refugees & humanitarian",
-   "score": 143
+   "score": 142
   },
   {
    "title": "Important Update for Manitoba Provincial Nominee Program – Business Investor Stream",
@@ -73,7 +73,7 @@
    "source": "Immigrate Manitoba",
    "summary": "Changes to the Business Investor Stream Entrepreneur Pathway Business Performance Agreement The Manitoba Provincial Nominee Program (MPNP) has updated the Business Performance Agreement (BPA) under the Entrepreneur…",
    "topic": "Manitoba & PNP",
-   "score": 100
+   "score": 99
   },
   {
    "title": "Update: 2025 Temporary Public Policy to Facilitate Work Permits for Prospective Provincial Nominee Program Candidates",
@@ -103,7 +103,7 @@
    "source": "IRCC",
    "summary": "The Government of Canada has an ambitious talent attraction agenda focused on identifying and welcoming top talent in sustainable numbers to drive economic growth and innovation.",
    "topic": "Express Entry",
-   "score": 98
+   "score": 97
   },
   {
    "title": "Building a stronger Canada through a well-managed, predictable immigration system",
@@ -153,7 +153,7 @@
    "source": "IRCC",
    "summary": "October 16, 2026—Kitchener, Ontario—Building a stronger Canada means restoring confidence in a well-managed immigration system that meets our economic needs. This includes attracting and retaining skilled talent to complement the Canadian workforce and drive…",
    "topic": "Express Entry",
-   "score": 85
+   "score": 84
   }
  ],
  "eeDraws": [
