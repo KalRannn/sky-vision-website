@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:58:23.153Z",
+ "generatedAt": "2027-01-02T06:39:44.777Z",
  "windowDays": 90,
  "sourcesOk": {
   "newsreleases": true,
@@ -7,7 +7,7 @@
   "statements": true,
   "notices": true,
   "eeRounds": true,
-  "manitoba": true
+  "manitoba": false
  },
  "top": [
   "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/canada-taking-steps-manage-resettlement-programs.html",
@@ -23,7 +23,7 @@
    "source": "Immigrate Manitoba",
    "summary": "The technical issues affecting the Manitoba Provincial Nominee Program (MPNP) login page, reported on December 31, 2026, have been resolved. We apologize for any inconvenience this may have caused.",
    "topic": "Manitoba & PNP",
-   "score": 50
+   "score": 49
   },
   {
    "title": "New Temporary Public Policy to Support Manitoba’s Workforce Strategy",
@@ -93,7 +93,7 @@
    "source": "IRCC",
    "summary": "For 2027, Immigration, Refugees and Citizenship Canada (IRCC) expects to issue up to 403,000 study permits , including 150,000 permits for new arrivals and 253,000 permit extensions for people already in Canada. This represents a decrease from the 2026 target…",
    "topic": "Study permits",
-   "score": 132
+   "score": 131
   },
   {
    "title": "Express Entry updates make it easier for top researchers to continue contributing to Canada’s innovation ecosystem",
